@@ -1,9 +1,7 @@
 import 'package:flutter/material.dart';
-import 'pages/home_page.dart';
+import 'pages/landing_page.dart';
 
-void main() {
-  runApp(const MyApp());
-}
+void main() => runApp(const MyApp());
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -11,13 +9,16 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Base App',
+      title: 'High Spy',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        primarySwatch: Colors.blue,
+        brightness: Brightness.dark,
+        scaffoldBackgroundColor: const Color(0xFF0A0A0A),
+        colorSchemeSeed: const Color(0xFFFF1E3A),
         useMaterial3: true,
+        fontFamily: 'monospace',
       ),
-      home: const HomePage(),
+      home: const LandingPage(),
     );
   }
 }
