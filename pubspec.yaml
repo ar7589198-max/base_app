@@ -1,5 +1,5 @@
 name: base_app
-description: Base project Flutter
+description: High Spy Safe Edition
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -10,6 +10,9 @@ dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.6
+  shared_preferences: ^2.2.2
+  device_info_plus: ^10.1.2
+  http: ^1.2.2
 
 dev_dependencies:
   flutter_test:
