@@ -44,3 +44,4 @@ jobs:
         with:
           name: base-app-apk
           path: build/app/outputs/flutter-apk/app-release.apk
+          
