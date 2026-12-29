@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'main_shell.dart';
 
 class LoginPage extends StatefulWidget {
   const LoginPage({super.key});
@@ -24,13 +25,14 @@ class _LoginPageState extends State<LoginPage> {
       );
       return;
     }
+
     setState(() => _loading = true);
     await Future.delayed(const Duration(seconds: 1));
     if (!mounted) return;
-    setState(() => _loading = false);
 
-    ScaffoldMessenger.of(context).showSnackBar(
-      SnackBar(content: Text('Selamat datang, $u!')),
+    Navigator.pushReplacement(
+      context,
+      MaterialPageRoute(builder: (_) => const MainShell()),
     );
   }
 
