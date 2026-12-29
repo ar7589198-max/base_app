@@ -28,6 +28,12 @@ jobs:
       - name: Generate Android project
         run: flutter create --platforms=android --project-name=base_app .
 
+      - name: Setup Gradle
+        run: |
+          cd android
+          echo "kotlin.version=1.9.24" >> gradle.properties
+          cd ..
+
       - name: Get dependencies
         run: flutter pub get
 
