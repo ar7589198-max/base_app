@@ -28,11 +28,10 @@ jobs:
       - name: Generate Android project
         run: flutter create --platforms=android --project-name=base_app .
 
-      - name: Setup Gradle
+      - name: Set Kotlin version
         run: |
-          cd android
-          echo "kotlin.version=1.9.24" >> gradle.properties
-          cd ..
+          echo "kotlin.version=1.9.24" >> android/gradle.properties
+          echo "org.gradle.jvmargs=-Xmx4G" >> android/gradle.properties
 
       - name: Get dependencies
         run: flutter pub get
